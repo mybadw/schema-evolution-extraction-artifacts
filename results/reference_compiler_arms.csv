@@ -1,0 +1,9 @@
+model,corpus,order,n,valid,omitted,extension_exact,all_exact
+qwen,sgd_test,first,28,28,28,0,0
+qwen,sgd_test,last,28,28,14,11,11
+qwen,sroie_test,first,64,64,64,0,0
+qwen,sroie_test,last,64,64,0,53,26
+smol,sgd_test,first,28,28,28,0,0
+smol,sgd_test,last,28,28,3,13,10
+smol,sroie_test,first,64,41,41,0,0
+smol,sroie_test,last,64,63,0,5,1

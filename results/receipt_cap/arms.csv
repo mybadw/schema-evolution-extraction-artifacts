@@ -1,0 +1,9 @@
+model,arm,cap,n,omitted,invalid,exact,wrong,full_exact,cap_stop,local_112_matches_archived
+qwen,end_strict,112,64,0,0,53,11,26,0,62
+qwen,end_strict,336,64,0,0,53,11,26,0,62
+qwen,prompt_last_grammar_first,112,64,64,0,0,0,0,0,63
+qwen,prompt_last_grammar_first,336,64,64,0,0,0,0,0,63
+smol,end_strict,112,64,0,0,50,14,11,0,63
+smol,end_strict,336,64,0,0,50,14,11,0,63
+smol,prompt_last_grammar_first,112,64,42,22,0,0,0,22,57
+smol,prompt_last_grammar_first,336,64,55,9,0,0,0,9,57

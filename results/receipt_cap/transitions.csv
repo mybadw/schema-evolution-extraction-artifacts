@@ -1,0 +1,9 @@
+model,arm,state_112,state_336,count
+qwen,end_strict,exact,exact,53
+qwen,end_strict,wrong,wrong,11
+qwen,prompt_last_grammar_first,omitted,omitted,64
+smol,end_strict,exact,exact,50
+smol,end_strict,wrong,wrong,14
+smol,prompt_last_grammar_first,invalid,invalid,9
+smol,prompt_last_grammar_first,invalid,omitted,13
+smol,prompt_last_grammar_first,omitted,omitted,42

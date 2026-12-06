@@ -1,0 +1,5 @@
+metric,n,fixed,flexible,fixed_only,flexible_only
+valid,64,64,64,0,0
+omitted,64,0,0,0,0
+extension_exact,64,50,50,0,0
+all_exact,64,11,11,0,0
